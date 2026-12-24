@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 110">
+<rect x="3" y="3" width="94" height="104" fill="#fff2d5" stroke="#fff2d5" stroke-width="6" stroke-dasharray="5 3"/>
+<rect x="7" y="7" width="86" height="96" fill="#1e5146"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<rect x="11" y="11" width="78" height="88" stroke="#dfb36a"/>
+<path d="M18 49L50 20L82 49 M26 44V76H74V44 M58 27V20H68V36 M35 76V55H48V76 M55 51H67V63H55Z M61 51V63 M55 57H67 M19 77H81 M46 38H54V46H46Z" stroke="#fff1cf" stroke-width="2.6"/>
+<path d="M20 18v10m-5-5h10m55 0v10m-5-5h10M18 65v5m-2.5-2.5h5M79 61v5m-2.5-2.5h5" stroke="#edc580" stroke-width="1.7"/>
+</g>
+<text x="50" y="95" fill="#ffe1a2" font-family="Georgia,serif" font-size="11" letter-spacing="1" text-anchor="middle">04 / 2026</text>
+</svg>

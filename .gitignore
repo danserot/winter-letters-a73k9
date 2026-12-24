@@ -1,0 +1,10 @@
+node_modules/
+dist/
+private/
+qr/
+.env*
+!.env.example
+*.log
+tmp/
+.playwright-cli/
+output/playwright/

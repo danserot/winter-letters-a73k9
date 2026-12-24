@@ -1,0 +1,24 @@
+[build]
+publish = "public"
+functions = "functions"
+
+[functions]
+node_bundler = "esbuild"
+included_files = ["family-data/**"]
+
+[[redirects]]
+from = "/chapter/*"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/letters"
+to = "/index.html"
+status = 200
+
+[[headers]]
+for = "/*"
+  [headers.values]
+  X-Robots-Tag = "noindex, nofollow"
+  X-Content-Type-Options = "nosniff"
+  Referrer-Policy = "no-referrer"

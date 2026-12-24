@@ -1,0 +1,31 @@
+{
+  "name": "north-pole-post",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "build:demo": "tsc --noEmit && vite build --outDir tmp/public-demo --emptyOutDir && node scripts/build-demo.mjs",
+    "build:family-demo": "tsc --noEmit && vite build --outDir tmp/family-demo/public --emptyOutDir && node scripts/build-family-demo.mjs",
+    "start": "node server/index.mjs",
+    "test": "node --test --experimental-test-isolation=none server/site.test.mjs",
+    "qr": "node scripts/generate-qr.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "qrcode": "^1.5.4",
+    "typescript": "~5.8.3",
+    "vite": "^6.4.0"
+  }
+}
